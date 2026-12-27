@@ -1,0 +1,9 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+
+# Add document processing / OCR / ML / crypto dependencies here later
+# (recommend Python 3.11 or 3.12 venv for wheel compatibility):
+# opencv-python, paddleocr, pytesseract, pymupdf, pandas, numpy,
+# scikit-learn, networkx, openpyxl, cryptography, argon2-cffi, psycopg
